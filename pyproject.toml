@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "streamcheck"
+version = "0.0.1"
+authors = [
+  { name="YOUR_NAME", email="your.email@example.com" },
+]
+description = "A memory-efficient, generator-based CSV validator for data engineers."
+readme = "README.md"
+requires-python = ">=3.7"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: System :: Systems Administration",
+]
+
+[project.urls]
+"Homepage" = "https://github.com/aimanhaziqmy/streamcheck"

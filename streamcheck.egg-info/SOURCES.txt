@@ -1,0 +1,9 @@
+LICENSE
+README.md
+pyproject.toml
+streamcheck/__init__.py
+streamcheck/core.py
+streamcheck.egg-info/PKG-INFO
+streamcheck.egg-info/SOURCES.txt
+streamcheck.egg-info/dependency_links.txt
+streamcheck.egg-info/top_level.txt
